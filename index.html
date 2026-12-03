@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your First Cruise, Explained Simply · Yulian</title>
+<meta name="description" content="What a cruise is, how it differs from a hotel holiday, and how to book in 3 steps. By Yulian, independent inCruises partner.">
+<!-- og:image / og:url: after hosting, replace the relative path with the full https:// address of img/og.jpg (some apps ignore relative paths) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Your First Cruise, Explained Simply">
+<meta property="og:description" content="What a cruise is, cruise vs hotel, and how to book in 3 steps. By Yulian, independent inCruises partner.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F0F1F3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F0F1F3; --paper2:#E6E8EC; --ink:#1C2230; --ink2:#4A5163;
+  --aqua:#21CCF4; --navy:#013485; --card:#FFFFFF;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper2);color:var(--ink);
+  font:400 18px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.page{max-width:640px;margin:0 auto;background:var(--paper);min-height:100vh}
+@media (min-width:700px){.page{box-shadow:0 0 60px rgba(28,34,48,.10)}}
+
+/* hero */
+.hero{position:relative;color:#F0F1F3;overflow:hidden;background:#1C2230}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(10,14,24,.78) 0%,rgba(10,14,24,.45) 40%,rgba(10,14,24,.05) 62%,rgba(10,14,24,.55) 100%)}
+.hero .in{position:absolute;inset:0;z-index:1;padding:22px 24px;display:flex;flex-direction:column}
+.mark{font-weight:900;font-size:15px;letter-spacing:.12em;text-transform:uppercase;text-align:center}
+h1{margin:34px 0 0;font-weight:900;text-transform:uppercase;letter-spacing:-.03em;
+  line-height:1.07;font-size:clamp(44px,13.4vw,78px)}
+h1 span{color:var(--aqua);display:block}
+.by{margin-top:auto;font-size:15px;font-weight:600;font-style:italic;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+
+main{padding:8px 24px 8px}
+section{padding-top:34px}
+.label{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.num{font-weight:800;font-size:14px;letter-spacing:.06em}
+.pill{display:inline-block;background:var(--ink);color:var(--paper);font-weight:800;font-size:11px;
+  letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:4px 11px}
+h2{margin:0 0 14px;font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.98;font-size:clamp(32px,9.2vw,46px)}
+h2 em{font-style:normal;color:var(--navy)}
+p{margin:0 0 14px}
+.lead{font-size:20px}
+.punch{font-weight:800;font-size:20px}
+.item{margin:0 0 18px;padding-left:14px;border-left:3px solid var(--navy)}
+.item strong{display:block;font-weight:800;font-size:19px;line-height:1.3;margin-bottom:3px}
+.item p{margin:0}
+ul.honest{margin:6px 0 0;padding:0;list-style:none}
+ul.honest li{position:relative;padding-left:26px;margin-bottom:8px}
+ul.honest li::before{content:"";position:absolute;left:4px;top:.62em;width:10px;height:2px;background:var(--ink)}
+
+/* polaroids */
+.pol{background:var(--card);padding:10px 10px 34px;box-shadow:0 12px 28px rgba(28,34,48,.18);position:relative}
+.pol img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.one{width:78%;margin:18px auto 26px;transform:rotate(2deg)}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;margin:24px 0 30px}
+.collage .a{transform:rotate(-2deg)}
+.collage .b{transform:rotate(2deg);margin-top:10px}
+.collage .c{transform:rotate(1.5deg)}
+.collage .d{transform:rotate(-2.2deg);margin-top:10px}
+.collage .pol{padding:7px 7px 22px}
+
+/* steps */
+ol.steps{list-style:none;margin:4px 0 0;padding:0;counter-reset:s}
+ol.steps li{display:grid;grid-template-columns:44px 1fr;gap:0 12px;margin-bottom:18px}
+.sn{width:44px;height:44px;border-radius:50%;background:var(--aqua);color:var(--ink);
+  font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center}
+ol.steps strong{display:block;font-weight:800;font-size:19px;line-height:1.3;margin:9px 0 3px}
+ol.steps p{margin:0}
+
+/* contact */
+.cta{margin:30px -24px 0;padding:34px 24px 30px;background:var(--card);border-top:2px dashed rgba(28,34,48,.18)}
+.btn{display:block;text-align:center;text-decoration:none;border-radius:999px;font-weight:800;line-height:1.2}
+.btn-main{background:var(--aqua);color:var(--ink);font-size:20px;padding:17px 20px;box-shadow:0 6px 14px rgba(28,34,48,.18)}
+.btn-main small{display:block;font-weight:600;font-size:15px;margin-top:3px}
+.btn-wa{margin-top:12px;border:2px solid var(--ink);color:var(--ink);font-size:17px;padding:13px 20px}
+.btn:active{transform:translateY(1px)}
+.other{margin:18px 0 0;text-align:center;font-size:14px;color:var(--ink2)}
+.other a{font-weight:600}
+footer{padding:26px 24px 34px;text-align:center;font-size:14px;color:var(--ink2);font-style:italic}
+footer .mark{color:var(--ink);font-style:normal;margin-bottom:10px}
+/* ===== desktop (from 1024 px); mobile above stays untouched ===== */
+@media (min-width:1024px){
+  body{background:var(--paper)}
+  .page{max-width:none;box-shadow:none}
+
+  .hero{height:85vh;min-height:620px;max-height:1000px}
+  .hero::before{content:"";position:absolute;inset:-60px;background:#1C2230 url(img/hero_desktop_7277.jpg) 50% 40%/cover no-repeat;
+    filter:blur(40px) brightness(.5) saturate(.9)}
+  .hero img{position:absolute;top:0;right:0;height:100%;width:auto;max-width:58%;aspect-ratio:4/5;object-fit:cover;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26%);mask-image:linear-gradient(90deg,transparent 0,#000 26%)}
+  /* sea photo: sky behind the end of line 1 is light -> keep the scrim darker up to ~75 % of the width */
+  .hero::after{background:linear-gradient(90deg,rgba(10,14,24,.74) 0%,rgba(10,14,24,.6) 40%,rgba(10,14,24,.42) 66%,rgba(10,14,24,.16) 86%,rgba(10,14,24,.22) 100%)}
+  .hero h1{text-shadow:0 2px 28px rgba(10,14,24,.45)}
+  .hero .in{padding:40px max(56px,calc((100vw - 1200px)/2 + 48px)) 48px}
+  .hero .mark{text-align:left;font-size:16px}
+  h1{margin:auto 0 0;max-width:12em;font-size:clamp(64px,5.6vw,112px)}
+  .by{font-size:18px}
+  .hero .in::after{content:"";position:absolute;left:50%;bottom:30px;width:14px;height:14px;margin-left:-7px;
+    border-right:2px solid rgba(240,241,243,.8);border-bottom:2px solid rgba(240,241,243,.8);transform:rotate(45deg);pointer-events:none}
+
+  main{max-width:1200px;margin:0 auto;padding:0 48px 24px}
+  section{padding-top:88px}
+  section.s1{padding-top:48px}
+  h2{font-size:clamp(46px,4vw,64px);margin-bottom:22px}
+  .label{margin-bottom:10px}
+
+  .s1{display:grid;grid-template-columns:minmax(0,62ch) minmax(300px,1fr);gap:0 clamp(40px,5vw,72px);align-items:start}
+  .s1 .one{width:min(100%,400px);margin:12px auto 0}
+
+  .s2 .cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px;margin-top:6px}
+  .s2 .cmp .item{margin:0}
+  .s2 .cmp .item strong,ol.steps strong{min-height:2.6em}
+  .s2 .exp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 72px;margin-top:56px;
+    background:var(--card);padding:44px 48px 36px;box-shadow:0 8px 24px rgba(28,34,48,.08)}
+  .s2 .exp .item{border-left:0;padding-left:0;margin:0}
+  .collage{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px;margin:40px 0 8px}
+  .collage .b,.collage .d{margin-top:22px}
+  .collage .pol{padding:10px 10px 30px}
+
+  ol.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px;margin-top:10px}
+  ol.steps li{margin-bottom:0}
+
+  .cta{margin:96px 0 0;padding:64px 48px 56px;text-align:center}
+  .cta .label{justify-content:center}
+  .btns{display:flex;justify-content:center;align-items:stretch;gap:16px;margin-top:28px}
+  .btns .btn{display:flex;flex-direction:column;justify-content:center;transition:transform .15s,box-shadow .15s,background-color .15s,color .15s}
+  .btn-main{padding:17px 44px}
+  .btn-wa{margin-top:0;padding:17px 44px;min-width:220px}
+  .btn-main:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(28,34,48,.24)}
+  .btn-wa:hover{background:var(--ink);color:var(--paper)}
+  .btns .btn:active{transform:translateY(1px)}
+  .btns .btn:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+  .other{margin-top:22px;font-size:15px}
+  footer{padding:40px 48px 48px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="hero">
+  <picture><source media="(min-width:1024px)" srcset="img/hero_desktop_7277.jpg" width="1296" height="1620"><img src="img/hero.jpg" width="720" height="900" alt="Ship atrium: several decks, a glass chandelier and a spiral staircase"></picture>
+  <div class="in">
+    <div class="mark">Cruise Media</div>
+    <h1>Your First Cruise, <span>Explained Simply</span></h1>
+    <p class="by">By Yulian · independent inCruises partner</p>
+  </div>
+</header>
+
+<main>
+
+<section class="s1">
+  <div class="txt">
+  <div class="label"><span class="num">01</span></div>
+  <h2>What a <em>cruise</em> is</h2>
+  <p class="lead">A cruise is a holiday on a ship.</p>
+  <p>Your room, your meals and your evenings are on board. While you sleep, the ship moves. In the morning, you're in a new port. You go ashore, explore the city, and come back to the same room.</p>
+  <p class="punch">That's it. One booking, several places.</p>
+  </div>
+
+  <div class="pol one"><img src="img/cabin.jpg" width="720" height="900" loading="lazy" alt="Cruise cabin: bed, pillows and a bedside lamp"></div>
+</section>
+
+<section class="s2">
+  <div class="label"><span class="num">02</span></div>
+  <h2>Cruise <em>vs</em> hotel</h2>
+
+  <div class="cmp">
+  <div class="item"><strong>You move. Your room moves with you.</strong>
+    <p>No packing and unpacking every two days. No transfers, no trains between cities. You unpack once.</p></div>
+  <div class="item"><strong>Different cities, one trip.</strong>
+    <p>On a hotel holiday, you see one place. On a cruise, you usually see a new port almost every day.</p></div>
+  <div class="item"><strong>Food and evenings are on board.</strong>
+    <p>On most big lines, the fare usually covers your cabin, the main restaurant, the buffet and the theatre shows. Drinks, Wi&#8209;Fi, shore excursions, specialty restaurants and service charges are often extra. Rules differ by line, so always check what your fare includes before you book.</p></div>
+  </div>
+
+  <div class="collage">
+    <div class="pol a"><img src="img/wake.jpg" width="720" height="900" loading="lazy" alt="Open sea at sunset and the white wake behind the ship"></div>
+    <div class="pol b"><img src="img/buffet.jpg" width="720" height="900" loading="lazy" alt="Fresh fruit bowls at the buffet on board"></div>
+    <div class="pol c"><img src="img/show.jpg" width="864" height="1080" loading="lazy" alt="Evening show and dance floor on board"></div>
+    <div class="pol d"><img src="img/port.jpg" width="720" height="900" loading="lazy" alt="Another cruise ship in port, seen from our deck past a lifeboat"></div>
+  </div>
+
+  <div class="exp">
+  <div class="item"><strong>My experience.</strong>
+    <p>I've cruised in 2024, 2025 and 2026. Before that, my holidays were a hotel and a beach. Now I don't want to spend a whole holiday in one place anymore.</p></div>
+  <div class="item"><strong>Honestly, it's not for everyone.</strong>
+    <ul class="honest">
+      <li>You get a few hours in each port, not a few days.</li>
+      <li>Some people get seasick, especially on longer sea crossings.</li>
+      <li>If you want to stay put and do nothing in one spot, a hotel may suit you better.</li>
+      <li>Ships can be busy. Big ships feel like small towns.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="s3">
+  <div class="label"><span class="num">03</span></div>
+  <h2>How to book in <em>3&nbsp;steps</em></h2>
+  <ol class="steps">
+    <li><span class="sn">1</span><div><strong>DM me "CRUISE" on Instagram.</strong><p>Add your dates and where you'd like to go.</p></div></li>
+    <li><span class="sn">2</span><div><strong>We choose together.</strong><p>I'll show you options that fit your dates, and we'll go through what's included and what's not.</p></div></li>
+    <li><span class="sn">3</span><div><strong>I'll help you with the booking.</strong><p>Step by step, until it's done.</p></div></li>
+  </ol>
+</section>
+
+<section class="cta" id="contact">
+  <div class="label"><span class="num">04</span></div>
+  <h2><em>Message</em> me</h2>
+  <div class="btns">
+  <a class="btn btn-main" href="https://ig.me/m/yulian.cruises" rel="noopener">DM me CRUISE on Instagram<small>@yulian.cruises</small></a>
+  <a class="btn btn-wa" href="https://wa.me/436645310385" rel="noopener">WhatsApp</a>
+  </div>
+  <p class="other">Other contact: Telegram <a href="https://t.me/yulian23" rel="noopener">@yulian23</a></p>
+</section>
+
+</main>
+
+<footer>
+  <div class="mark">Cruise Media</div>
+  Yulian · independent inCruises partner. Not a cruise line, not a travel agency.
+</footer>
+
+</div>
+</body>
+</html>
