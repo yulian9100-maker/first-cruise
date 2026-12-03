@@ -80,6 +80,9 @@ ol.steps li{display:grid;grid-template-columns:44px 1fr;gap:0 12px;margin-bottom
 ol.steps strong{display:block;font-weight:800;font-size:19px;line-height:1.3;margin:9px 0 3px}
 ol.steps p{margin:0}
 
+/* about */
+.s4 .one{transform:rotate(-2deg)}
+
 /* contact */
 .cta{margin:30px -24px 0;padding:34px 24px 30px;background:var(--card);border-top:2px dashed rgba(28,34,48,.18)}
 .btn{display:block;text-align:center;text-decoration:none;border-radius:999px;font-weight:800;line-height:1.2}
@@ -129,6 +132,10 @@ footer .mark{color:var(--ink);font-style:normal;margin-bottom:10px}
   .collage{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px;margin:40px 0 8px}
   .collage .b,.collage .d{margin-top:22px}
   .collage .pol{padding:10px 10px 30px}
+
+  .s4{display:grid;grid-template-columns:minmax(300px,1fr) minmax(0,62ch);gap:0 clamp(40px,5vw,72px);align-items:center}
+  .s4 .one{grid-column:1;grid-row:1;width:min(100%,400px);margin:12px auto 0}
+  .s4 .txt{grid-column:2;grid-row:1}
 
   ol.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px;margin-top:10px}
   ol.steps li{margin-bottom:0}
@@ -217,8 +224,21 @@ footer .mark{color:var(--ink);font-style:normal;margin-bottom:10px}
   </ol>
 </section>
 
-<section class="cta" id="contact">
+<section class="s4" id="about">
+  <div class="txt">
   <div class="label"><span class="num">04</span></div>
+  <h2>About <em>me</em></h2>
+  <p class="lead">I'm Yulian. I live in Vienna, Austria.</p>
+  <p>I took my first cruise in 2024, and I've cruised every year since: 2024,&nbsp;2025,&nbsp;2026.</p>
+  <p>I'm an independent inCruises partner: not a cruise line, not a travel agency. I&nbsp;help people find a cruise that fits them and get through the booking, step by&nbsp;step.</p>
+  <p class="punch">Every photo on this page is mine.</p>
+  </div>
+
+  <div class="pol one"><img src="about.jpg" width="720" height="900" loading="lazy" alt="Yulian from behind, at the ship's railing, looking out at the open sea"></div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="label"><span class="num">05</span></div>
   <h2><em>Message</em> me</h2>
   <div class="btns">
   <a class="btn btn-main" href="https://ig.me/m/yulian.cruises" rel="noopener">DM me CRUISE on Instagram<small>@yulian.cruises</small></a>
